@@ -1,0 +1,97 @@
+body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fff5f8;
+      color: #333;
+    }
+    .navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #2e7d32;
+  display: flex;
+  justify-content:left;
+  gap: 70px; /* space between logo and nav links */
+  align-items: center;
+  padding: 10px 20px;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Logo Style (h1) */
+.navbar h1 {
+  color:goldenrod;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+/* Nav Links Container */
+.navbar a {
+  background-color: green;
+  color: white;
+  text-align: center;
+  padding: 12px 18px;
+  margin-left: 10px;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+/* Hover Effect */
+.navbar a:hover {
+  background-color: skyblue;
+}
+    .header {
+      
+      color: #2e7d32;
+      padding: 60px 20px;
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 48px;
+      font-weight: bold;
+    }
+
+    .header p {
+      font-size: 20px;
+      margin-top: 10px;
+    }
+
+    .content {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .content h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: green;
+    }
+
+    .content p {
+      font-size: 18px;
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+
+    .highlight {
+      background-color: #2e7d32;
+      padding: 15px;
+      border-left: 5px solid #d63384;
+      margin: 30px 0;
+      font-style: italic;
+      color: white;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 30px;
+      background-color:#2e7d32 ;
+      color: white;
+      font-size: 16px;
+    }
